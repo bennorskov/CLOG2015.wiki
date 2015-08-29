@@ -9,5 +9,6 @@ Your homework must have two things to get full credit:
 
 Suggestions on putting your work online:
 * Get your own webspace. **best option**
+* Get your New School webspace step up
 * Itch.io
 * Dropbox can be configured to do this as well  
