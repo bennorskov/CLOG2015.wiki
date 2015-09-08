@@ -2,5 +2,6 @@
 # Don't overwrite other's homework, that is mean. 
 ## Remember: You need a link to your repo and a link to a web player. 
 _Description:_ Make a machine that has several moving parts. 
+[Here's some good inspiration from OK GO](https://www.youtube.com/watch?v=qybUFnY7Y8w)
 
 
