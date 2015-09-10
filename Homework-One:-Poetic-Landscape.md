@@ -3,6 +3,8 @@
 ## Remember: You need a link to your repo and a link to a web player. 
 Description: Make a first person exploration experience
 
+[Paul Repo] (https://github.com/PaulSullivan87/Assignment-poetic-landscape-)
+
 [Will Web Build] (http://williamenders.com/unity)
 
 [Will Repo](https://github.com/WilliamEnders/CLOG1PoeticLandscape)
