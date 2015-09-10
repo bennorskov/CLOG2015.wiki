@@ -3,6 +3,8 @@
 ## Remember: You need a link to your repo and a link to a web player. 
 Description: Make a first person exploration experience
 
+[Will Web Build] (http://williamenders.com/PoeticLandscape.html)
+
 [Will Repo](https://github.com/WilliamEnders/CLOG1PoeticLandscape)
 
 [Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/09/07/week-1-poetic-landscape/)
