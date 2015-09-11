@@ -17,6 +17,8 @@ Description: Make a first person exploration experience
 
 [Li Web Build] (http://portfolio.newschool.edu/yangl395/?p=106)
 
+[Luis Huiza Repo] (https://github.com/Levitaar/Poetic-Landscape-1.git)
+
 [Gui Web Build] (http://portfolio.newschool.edu/guilhermecoelho/2015/09/07/poetic-landscape/)
 
 [Claire Repo] (https://github.com/Clairism/Poetic-Landscape)
