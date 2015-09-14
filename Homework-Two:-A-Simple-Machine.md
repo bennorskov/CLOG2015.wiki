@@ -8,3 +8,7 @@ _Description:_ Make a machine that has several moving parts.
 [Will Web Build] (http://williamenders.com/unity/machine)
 
 [Will Repo](https://github.com/WilliamEnders/CLOG1Week2)
+
+[Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/09/13/week-2-simple-machine-2/)
+
+[Andre Repo] (https://github.com/cardosoandre/clog2)
