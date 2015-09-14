@@ -12,3 +12,7 @@ _Description:_ Make a machine that has several moving parts.
 [Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/09/13/week-2-simple-machine-2/)
 
 [Andre Repo] (https://github.com/cardosoandre/clog2)
+
+[Gui Web Build]
+
+[Gui Repo] (https://github.com/guilhermeismco/Week-2-Homework)
