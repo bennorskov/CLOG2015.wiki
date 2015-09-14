@@ -9,7 +9,7 @@ Description: Make a first person exploration experience
 
 [Will Repo](https://github.com/WilliamEnders/CLOG1PoeticLandscape)
 
-[Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/09/13/week-1-poetic-landscape-2/)
+[Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/09/07/week-1-poetic-landscape-2/)
 
 [Andre Repo] (https://github.com/cardosoandre/clog1)
 
