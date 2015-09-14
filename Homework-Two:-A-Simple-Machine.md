@@ -13,6 +13,6 @@ _Description:_ Make a machine that has several moving parts.
 
 [Andre Repo] (https://github.com/cardosoandre/clog2)
 
-[Gui Web Build]
+[Gui Web Build] (http://portfolio.newschool.edu/guilhermecoelho/2015/09/14/a-simple-machine/)
 
 [Gui Repo] (https://github.com/guilhermeismco/Week-2-Homework)
