@@ -5,3 +5,6 @@ _Description:_ Make a machine that has several moving parts.
 [Here's some good inspiration from OK GO](https://www.youtube.com/watch?v=qybUFnY7Y8w)
 
 
+[Will Web Build] (http://williamenders.com/unity/machine)
+
+[Will Repo](https://github.com/WilliamEnders/CLOG1Week2)
