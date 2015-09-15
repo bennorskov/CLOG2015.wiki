@@ -16,3 +16,7 @@ _Description:_ Make a machine that has several moving parts.
 [Gui Web Build] (http://portfolio.newschool.edu/guilhermecoelho/2015/09/14/a-simple-machine/)
 
 [Gui Repo] (https://github.com/guilhermeismco/Week-2-Homework)
+
+[Claire Web Build] (https://dl.dropboxusercontent.com/u/325951759/Interactive%20Scene%20-%20Find%20Your%20Music/Interactive%20Scene%20-%20Find%20Your%20Music.html)
+
+[Claire Repo] (https://github.com/Clairism/Simple-Machine)
