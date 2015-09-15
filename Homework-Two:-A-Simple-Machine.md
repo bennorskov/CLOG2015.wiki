@@ -13,6 +13,10 @@ _Description:_ Make a machine that has several moving parts.
 
 [Andre Repo] (https://github.com/cardosoandre/clog2)
 
+[Luis Huiza Web Build] (https://www.dropbox.com/sh/w8lmpbfin6xaf1s/AADhYT6wif66i0uRYA_g4xYza?dl=0)
+
+[Luis Huiza Repo] (https://github.com/Levitaar/Physics-RigidBodies-Vector.git)
+
 [Gui Web Build] (http://portfolio.newschool.edu/guilhermecoelho/2015/09/14/a-simple-machine/)
 
 [Gui Repo] (https://github.com/guilhermeismco/Week-2-Homework)
