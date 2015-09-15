@@ -20,3 +20,7 @@ _Description:_ Make a machine that has several moving parts.
 [Claire Web Build] (https://dl.dropboxusercontent.com/u/325951759/Interactive%20Scene%20-%20Find%20Your%20Music/Interactive%20Scene%20-%20Find%20Your%20Music.html)
 
 [Claire Repo] (https://github.com/Clairism/Simple-Machine)
+
+[Hasibe Repo] (https://github.com/Haserde/Week-2)
+
+[Hasibe Web Build] (http://portfolio.newschool.edu/erdeh815/2015/09/15/simple-machine-2/)
