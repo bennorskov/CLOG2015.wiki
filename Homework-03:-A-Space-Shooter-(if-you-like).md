@@ -14,4 +14,5 @@ _Description_ Make a game prototype that includes:
 [Andre Repo] (https://github.com/cardosoandre/clog3)
 
 [Gui Web Build] (http://portfolio.newschool.edu/guilhermecoelho/2015/09/20/space-shooter/)
+
 [Gui Repo] (https://github.com/guilhermeismco/Week-3-Homework)
