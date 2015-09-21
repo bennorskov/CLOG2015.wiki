@@ -6,3 +6,10 @@ _Description_ Make a game prototype that includes:
 * Collision
 * Prefabs
 * Your own control scheme
+
+=========================
+
+[Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/09/20/week-3-space-shooter/)
+
+[Andre Repo] (https://github.com/cardosoandre/clog3)
+
