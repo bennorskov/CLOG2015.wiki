@@ -16,3 +16,7 @@ _Description_ Make a game prototype that includes:
 [Gui Web Build] (http://portfolio.newschool.edu/guilhermecoelho/2015/09/20/space-shooter/)
 
 [Gui Repo] (https://github.com/guilhermeismco/Week-3-Homework)
+
+[Will Web Build] (http://www.williamenders.com/unity/bloodbowl)
+
+[Will Repo] (https://github.com/WilliamEnders/CLOG1WEEK3)
