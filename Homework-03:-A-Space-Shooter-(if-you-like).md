@@ -28,3 +28,7 @@ _Description_ Make a game prototype that includes:
 [Hasibe Web Build] (http://portfolio.newschool.edu/erdeh815/2015/09/22/cube-shooter-2/)
 
 [Hasibe Repo] (https://github.com/Haserde/Week-3)
+
+[Li Web Build] (http://portfolio.newschool.edu/yangl395/2015/09/22/core-lab-game-2/)
+
+[Li Repo] (https://github.com/yangl395/PARSONS-Landscape/tree/master/LIFE/Final)
