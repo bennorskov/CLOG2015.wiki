@@ -20,3 +20,7 @@ _Description_ Make a game prototype that includes:
 [Will Web Build] (http://www.williamenders.com/unity/bloodbowl)
 
 [Will Repo] (https://github.com/WilliamEnders/CLOG1WEEK3)
+
+[Claire Web Build] (https://dl.dropboxusercontent.com/u/325951759/Space%20Shooter/Space%20Shooter.html)
+
+[Claire Repo] (https://github.com/Clairism/Space-Shooter)
