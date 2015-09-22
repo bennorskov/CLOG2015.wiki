@@ -24,3 +24,7 @@ _Description_ Make a game prototype that includes:
 [Claire Web Build] (https://dl.dropboxusercontent.com/u/325951759/Space%20Shooter/Space%20Shooter.html)
 
 [Claire Repo] (https://github.com/Clairism/Space-Shooter)
+
+[Hasibe Web Build] (http://portfolio.newschool.edu/erdeh815/2015/09/22/cube-shooter-2/)
+
+[Hasibe Repo] (https://github.com/Haserde/Week-3)
