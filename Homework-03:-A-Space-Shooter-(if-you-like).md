@@ -32,3 +32,5 @@ _Description_ Make a game prototype that includes:
 [Li Web Build] (http://portfolio.newschool.edu/yangl395/2015/09/22/core-lab-game-2/)
 
 [Li Repo] (https://github.com/yangl395/PARSONS-Landscape/tree/master/LIFE/Final)
+
+[Christina Web Build] (http://cgoefron.com/clog/SpaceShooter.html)
