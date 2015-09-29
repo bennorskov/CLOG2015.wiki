@@ -29,6 +29,8 @@ _Description_ Make a game prototype that includes:
 
 [Hasibe Repo] (https://github.com/Haserde/Week-3)
 
+[Paul Repo]  (https://github.com/PaulSullivan87/Homework4-space-shooter-)
+
 [Li Web Build] (http://portfolio.newschool.edu/yangl395/2015/09/22/core-lab-game-2/)
 
 [Li Repo] (https://github.com/yangl395/PARSONS-Landscape/tree/master/LIFE/Final)
