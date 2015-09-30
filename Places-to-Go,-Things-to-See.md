@@ -7,3 +7,4 @@ This is a general list of cool organizations and galleries in the NYC area that 
 * [Internet Yami-Ichi](http://yami-ichi.biz/nyc/)
 * [School for Poetic Computation](http://sfpc.io/)
 * [NYU Game Center](http://gamecenter.nyu.edu/)
+* [Playcrafting] (http://www.playcrafting.com/)
