@@ -9,6 +9,7 @@ As a New School student, you have free unlimited access to Lynda.com. It's one o
 [Game Feel and Juice](https://www.youtube.com/watch?v=216_5nu4aVQ)
 
 A video outlining some of the ideas to make games feel better. 
+
 [Game Feel by Steve Swink](http://www.game-feel.com/)
 
 A book that you have free access to through the New School Library site. You should definitely read up a bit on this. 
