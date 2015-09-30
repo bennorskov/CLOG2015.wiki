@@ -8,7 +8,7 @@ As a New School student, you have free unlimited access to Lynda.com. It's one o
 ###Game Design Theory and Techniques
 [Game Feel and Juice](https://www.youtube.com/watch?v=216_5nu4aVQ)
 
-A video outlining some of the ideas to make games feel better. 
+A video outlining some of the ideas to make games feel better. (Submitted by Andre)
 
 [Game Feel by Steve Swink](http://www.game-feel.com/)
 
