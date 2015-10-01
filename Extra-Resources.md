@@ -6,6 +6,16 @@ It's always a good idea to go look up the video of any topic I cover in class. I
 ###[Lynda](http://lynda.com)
 As a New School student, you have free unlimited access to Lynda.com. It's one of the better tutorial sites in existence. 
 
+##Sound
+###[Audacity](http://www.audacityteam.org/)
+Free sound editor. Quite powerful, mac or PC.
+
+###[Chiptone](http://sfbgames.com/chiptone/)
+Sound effects generator for boops and blips.
+
+###[Free Sound](http://freesound.org/)
+Great resource for finding cool free sound resources. 
+
 ##Other Game Resources
 ###Game Design Theory and Techniques
 [Game Feel and Juice](https://www.youtube.com/watch?v=216_5nu4aVQ)
