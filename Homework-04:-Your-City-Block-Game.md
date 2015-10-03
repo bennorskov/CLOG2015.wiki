@@ -1,1 +1,4 @@
-#Post your homework below
+# Please put your links below. 
+# Don't overwrite other's homework, that is mean. 
+## Remember: You need a link to your repo and a link to a web player. 
+_Description_ Make a game that integrates a style of play and has 2 (or more) buildings you created yourself in Maya (or other 3D program)
