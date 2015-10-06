@@ -17,6 +17,6 @@ _Description_ Make a game that integrates a style of play and has 2 (or more) bu
 
 [Claire Repo] (https://github.com/Clairism/City-Block)
 
-[Claire Web Build] (http://www.williamenders.com/unity/cutamari/)
+[Will Web Build] (http://www.williamenders.com/unity/cutamari/)
 
-[Claire Repo] (https://github.com/WilliamEnders/CLOG1Week4)
+[Will Repo] (https://github.com/WilliamEnders/CLOG1Week4)
