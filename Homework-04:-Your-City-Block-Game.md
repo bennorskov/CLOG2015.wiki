@@ -16,3 +16,7 @@ _Description_ Make a game that integrates a style of play and has 2 (or more) bu
 [Claire Web Build] (https://dl.dropboxusercontent.com/u/325951759/Machine%20City/Machine%20City.html)
 
 [Claire Repo] (https://github.com/Clairism/City-Block)
+
+[Claire Web Build] (http://www.williamenders.com/unity/cutamari/)
+
+[Claire Repo] (https://github.com/WilliamEnders/CLOG1Week4)
