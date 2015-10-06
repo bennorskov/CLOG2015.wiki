@@ -28,5 +28,10 @@ A book that you have free access to through the New School Library site. You sho
 
 ###Game News Sites
 [Killscreen](http://killscreendaily.com/)
+It's like the New Yorker of video games. They also have events here in NYC. Expect to find the strangest games here. 
 
-It's like the New Yorker of video games. They also have events here in NYC. 
+[Kotaku](http://kotaku.com/)
+Classic Blog with a fair amount of Indie Game coverage.
+
+[First Person Scholar](http://www.firstpersonscholar.com/)
+This is a semi-academic online journal. If you look closely, you may find articles by people you know. 
