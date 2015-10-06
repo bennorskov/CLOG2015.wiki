@@ -30,3 +30,5 @@ _Description:_ Make a machine that has several moving parts.
 [Hasibe Web Build] (http://portfolio.newschool.edu/erdeh815/2015/09/15/simple-machine-2/)
 
 [Myrto Repo] (https://github.com/myrtoD/Simple-Machine-Project)
+
+[Myrto Web Build] (http://portfolio.newschool.edu/clog2015myrto/2015/10/06/simple-machine-game/)
