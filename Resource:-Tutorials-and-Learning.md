@@ -25,3 +25,8 @@ A video outlining some of the ideas to make games feel better. (Submitted by And
 [Game Feel by Steve Swink](http://www.game-feel.com/)
 
 A book that you have free access to through the New School Library site. You should definitely read up a bit on this. 
+
+###Game News Sites
+[Killscreen](http://killscreendaily.com/)
+
+It's like the New Yorker of video games. They also have events here in NYC. 
