@@ -6,3 +6,7 @@ _Description_ Make a game that integrates a style of play and has 2 (or more) bu
 [Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/10/06/week-4-city-block/)
 
 [Andre Repo] (https://github.com/cardosoandre/clog4)
+
+[Hasibe Web Build] (http://portfolio.newschool.edu/erdeh815/2015/10/06/week-4-polish/
+
+[Hasibe Repo] (https://github.com/Haserde/Week-4)
