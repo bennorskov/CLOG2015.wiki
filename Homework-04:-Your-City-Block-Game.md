@@ -3,6 +3,6 @@
 ## Remember: You need a link to your repo and a link to a web player. 
 _Description_ Make a game that integrates a style of play and has 2 (or more) buildings you created yourself in Maya (or other 3D program)
 
-Andre Web Build [https://dl.dropboxusercontent.com/s/gzn7761n99ymf8s/City%20Block%20Web%20Build.html?dl=0]
+[Andre Web Build] (https://dl.dropboxusercontent.com/s/gzn7761n99ymf8s/City%20Block%20Web%20Build.html?dl=0)
 
-Andre Repo [https://github.com/cardosoandre/clog4]
+[Andre Repo] (https://github.com/cardosoandre/clog4)
