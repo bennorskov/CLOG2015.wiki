@@ -27,5 +27,8 @@ _Description_ Make a game that integrates a style of play and has 2 (or more) bu
 
 [Myrto Web Build] (http://portfolio.newschool.edu/clog2015myrto/2015/10/06/city-block/)
 
+[Charlotte Repo] (https://github.com/charlotte-alvelita/City-Block)
+
+[Charlotte Web Build] (http://portfolio.newschool.edu/charlottexalvelitaxgrillet/2015/10/06/city-block-game/)
 
 
