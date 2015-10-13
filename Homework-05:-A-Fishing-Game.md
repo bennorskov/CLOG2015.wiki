@@ -10,3 +10,7 @@ _Description_ Make a game that has a fish, a lure, and the ability to catch the 
 [Hasibe Web Build] (http://portfolio.newschool.edu/erdeh815/2015/10/13/shoot-for-the-stars/)
 
 [Hasibe Repo] (https://github.com/Haserde/Week-5)
+
+[Will Web Build] (http://williamenders.com/unity/fishing/)
+
+[Will Repo] (https://github.com/WilliamEnders/CLOG1Week5)
