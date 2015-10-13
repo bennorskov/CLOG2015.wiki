@@ -25,7 +25,7 @@ _Description_ Make a game that has a fish, a lure, and the ability to catch the 
 
 [Christina Web Build] (http://cgoefron.com/clog/FishingScene1.html)
 
-[Christina Repo] ()
+[Christina Repo] (https://github.com/cgoefron/FishingGame)
 
 [Myrto Web Build] (http://portfolio.newschool.edu/clog2015myrto/2015/10/13/fishing-game/)
 
