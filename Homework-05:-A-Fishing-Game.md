@@ -18,3 +18,7 @@ _Description_ Make a game that has a fish, a lure, and the ability to catch the 
 [Gui Build] (https://dl.dropboxusercontent.com/s/2k55ebiqy98eoq8/build.html?dl=0)
 
 [Gui Repo] (https://github.com/guilhermeismco/week-5-homework)
+
+[Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/10/13/week-5-fishing-game/)
+
+[Andre Repo] (https://github.com/cardosoandre/clog5)
