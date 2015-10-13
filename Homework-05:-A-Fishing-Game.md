@@ -6,3 +6,7 @@ _Description_ Make a game that has a fish, a lure, and the ability to catch the 
 [Claire Web Build] (https://dl.dropboxusercontent.com/u/325951759/Fishing-like/Fishing-like.html)
 
 [Claire Repo] (https://github.com/Clairism/Fishing)
+
+[Hasibe Web Build] (http://portfolio.newschool.edu/erdeh815/2015/10/13/shoot-for-the-stars/)
+
+[Hasibe Repo] (https://github.com/Haserde/Week-5)
