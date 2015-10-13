@@ -14,3 +14,7 @@ _Description_ Make a game that has a fish, a lure, and the ability to catch the 
 [Will Web Build] (http://williamenders.com/unity/fishing/)
 
 [Will Repo] (https://github.com/WilliamEnders/CLOG1Week5)
+
+[Gui Build] (https://dl.dropboxusercontent.com/s/2k55ebiqy98eoq8/build.html?dl=0)
+
+[Gui Repo] (https://github.com/guilhermeismco/week-5-homework)
