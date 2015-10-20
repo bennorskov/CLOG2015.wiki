@@ -25,3 +25,7 @@ _Description_ Subvert and use FPS mechanics to make a non shooter game. (You can
 [Gui Build] (https://dl.dropboxusercontent.com/s/6egvhhr33ounriq/FPShooterish.html?dl=0)
 
 [Gui Repo] (https://github.com/guilhermeismco/week-6-homework)
+
+[Christina Build] (http://cgoefron.com/clog/FPSomething.html)
+
+[Christina Repo] 
