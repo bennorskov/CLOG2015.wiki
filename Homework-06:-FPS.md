@@ -6,3 +6,7 @@ _Description_ Subvert and use FPS mechanics to make a non shooter game. (You can
 [Claire Web Build] (https://dl.dropboxusercontent.com/u/325951759/Step%20by%20Step%20(FPS-like)/Step%20by%20Step.html)
 
 [Claire Repo] (https://github.com/Clairism/FPS-like)
+
+[Andre Web Build] (https://dl.dropboxusercontent.com/s/ncum550yzc1ihbu/FPSolo%20Web.html?dl=0)
+
+[Andre Repo] (https://github.com/cardosoandre/clog6)
