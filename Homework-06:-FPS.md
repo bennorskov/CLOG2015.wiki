@@ -3,7 +3,7 @@
 ## Remember: You need a link to your repo and a link to a web player. 
 _Description_ Subvert and use FPS mechanics to make a non shooter game. (You can also make a shooter game, but that's not as interesting.) 
 
-[Paul Repo] https://github.com/PaulSullivan87/FPS
+[Paul Repo] (https://github.com/PaulSullivan87/FPS)
 
 [Claire Web Build] (https://dl.dropboxusercontent.com/u/325951759/Step%20by%20Step%20(FPS-like)/Step%20by%20Step.html)
 
