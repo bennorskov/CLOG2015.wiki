@@ -14,3 +14,7 @@ _Description_ Subvert and use FPS mechanics to make a non shooter game. (You can
 [Will Web Build] (http://williamenders.com/unity/shaving/)
 
 [Will Repo] (https://github.com/WilliamEnders/CLOG1Week6)
+
+[Hasibe Build] (http://portfolio.newschool.edu/erdeh815/2015/10/19/fpsomething/)
+
+[Hasibe Repo] (https://github.com/Haserde/Week-6)
