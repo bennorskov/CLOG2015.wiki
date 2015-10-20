@@ -18,3 +18,7 @@ _Description_ Subvert and use FPS mechanics to make a non shooter game. (You can
 [Hasibe Build] (http://portfolio.newschool.edu/erdeh815/2015/10/19/fpsomething/)
 
 [Hasibe Repo] (https://github.com/Haserde/Week-6)
+
+[Gui Build] (https://dl.dropboxusercontent.com/s/6egvhhr33ounriq/FPShooterish.html?dl=0)
+
+[Gui Repo] (https://github.com/guilhermeismco/week-6-homework)
