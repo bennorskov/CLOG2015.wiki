@@ -28,4 +28,4 @@ _Description_ Subvert and use FPS mechanics to make a non shooter game. (You can
 
 [Christina Build] (http://cgoefron.com/clog/FPSomething.html)
 
-[Christina Repo] 
+[Christina Repo] (https://github.com/cgoefron/FPSomething)
