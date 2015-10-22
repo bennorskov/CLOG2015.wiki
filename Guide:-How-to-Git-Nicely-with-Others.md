@@ -5,6 +5,6 @@ When working on your own repo, it's easy to not mess it up. When working with ot
 3. Commit your Changes
 4. Pull other’s changes
 5. Merge (usually happens automatically)
-6. Figure out merge conflicts
-7. Commit
+6. _If Merge Didn't Happen_ Figure out merge conflicts
+7. _If !Merge_ Commit Again
 8. Push Merged Code
