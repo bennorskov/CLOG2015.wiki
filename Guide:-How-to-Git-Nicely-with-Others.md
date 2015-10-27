@@ -3,9 +3,11 @@ When working on your own repo, it's easy to not mess it up. When working with ot
 
 ####Before You Start Working:
 1. Pull other changes
+
 ####Do Work
 1. Make Changes and Save
 2. Commit your Changes
+
 ####Pull Down Any Other Changes
 1. Pull other’s changes
 2. Merge (usually happens automatically)
