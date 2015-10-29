@@ -8,3 +8,4 @@ This is a general list of cool organizations and galleries in the NYC area that 
 * [School for Poetic Computation](http://sfpc.io/)
 * [NYU Game Center](http://gamecenter.nyu.edu/)
 * [Playcrafting] (http://www.playcrafting.com/)
+* [Art Haps, Guide to Gallery Openings] (https://www.arthaps.com)
