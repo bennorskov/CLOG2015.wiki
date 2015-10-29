@@ -1,4 +1,12 @@
-#Please Put the link to your Repo below
+# Please put your links below. 
+# Don't overwrite other's homework, that is mean. 
+## Remember: You need a link to your repo and a link to a web player. 
+_Description_ Make a cool game in a group! 
+
+Must look finished! 
+* Title Screen
+* Control Screen
+* End Screen
 
 Paul, Claire, Gui and Luis [OneDimensionMario](https://github.com/guilhermeismco/One-Dimension-Mario)
 
