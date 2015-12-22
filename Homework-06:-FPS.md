@@ -33,4 +33,4 @@ _Description_ Subvert and use FPS mechanics to make a non shooter game. (You can
 
 [Luis Huiza Build] (https://dl.dropboxusercontent.com/u/465711725/LV01100000/LV01100000.html)
 
-[Luis Huiza Build] (https://github.com/Levitaar/FPSomething.git)
+[Luis Huiza Repo] (https://github.com/Levitaar/FPSomething.git)
