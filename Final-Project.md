@@ -9,11 +9,6 @@ Must have:
 * End Screen
 
 
-
-
-
-
-
 **Rave Bonanza**
      by Claire, Paul and Charlotte
 
