@@ -21,4 +21,4 @@ Must have:
 
 [Repo] (https://github.com/cardosoandre/Splash-Clash.git)
 
-[Web Build] (https://andremc.com/unity/splashclash)
+[Web Build] (https://andremc.com/unity/splashclash/)
