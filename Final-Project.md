@@ -16,3 +16,11 @@ Must have:
 
 [Web build -- dropbox] (https://dl.dropboxusercontent.com/u/325951759/Rave%20Bonanza/Rave%20Bonanza.html)
 
+**Splash Clash**
+
+     by Andre, Luis, and Christina
+
+[Repo] (https://github.com/cardosoandre/Splash-Clash.git)
+
+[Web Build -- dropbox] (https://dl.dropboxusercontent.com/u/465711725/SplashClash/SplashClash.html)
+
