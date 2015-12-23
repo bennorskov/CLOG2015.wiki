@@ -32,3 +32,7 @@ _Description:_ Make a machine that has several moving parts.
 [Myrto Repo] (https://github.com/myrtoD/Simple-Machine-Project)
 
 [Myrto Web Build] (http://portfolio.newschool.edu/clog2015myrto/2015/10/06/simple-machine-game/)
+
+[Christina Repo](https://github.com/cgoefron/Week-2-)
+
+[Christina Web Build] (http://www.cgoefron.com/clog/horsplosion/horsplosion.html)
