@@ -3,6 +3,10 @@
 ## Remember: You need a link to your repo and a link to a web player. 
 _Description_ Make a game that integrates a style of play and has 2 (or more) buildings you created yourself in Maya (or other 3D program)
 
+[Charlotte Repo] (https://github.com/charlotte-alvelita/City-Block)
+
+[Charlotte Web Build] (http://portfolio.newschool.edu/charlottexalvelitaxgrillet/2015/10/06/city-block-game/)
+
 [Paul Repo] (https://github.com/PaulSullivan87/Homework-6)
 
 [Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/10/06/week-4-city-block/)
@@ -28,10 +32,6 @@ _Description_ Make a game that integrates a style of play and has 2 (or more) bu
 [Myrto Repo] (https://github.com/myrtoD/City-Block)
 
 [Myrto Web Build] (http://portfolio.newschool.edu/clog2015myrto/2015/10/06/city-block/)
-
-[Charlotte Repo] (https://github.com/charlotte-alvelita/City-Block)
-
-[Charlotte Web Build] (http://portfolio.newschool.edu/charlottexalvelitaxgrillet/2015/10/06/city-block-game/)
 
 [Gui Build] (https://dl.dropboxusercontent.com/s/hvv936097lk7p7n/city%20block.html?dl=0)
 
