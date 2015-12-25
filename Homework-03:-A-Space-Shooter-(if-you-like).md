@@ -9,6 +9,9 @@ _Description_ Make a game prototype that includes:
 
 =========================
 
+[Charlotte Web Build] ()
+[Charlotte Repo] ()
+
 [Andre Web Build] (http://portfolio.newschool.edu/clog2015/2015/09/20/week-3-space-shooter/)
 
 [Andre Repo] (https://github.com/cardosoandre/clog3)
