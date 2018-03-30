@@ -1,5 +1,5 @@
 # Welcome to the CLOG2015 wiki!  
-##[Here is our syllabus!](https://docs.google.com/document/d/1MHzyk076SuogFmk1QBozkOKz7u9yxVEjiyhxI6loDtw/)  
+## [Here is our syllabus!](https://docs.google.com/document/d/1MHzyk076SuogFmk1QBozkOKz7u9yxVEjiyhxI6loDtw/)  
 ## Homework Submission Guidelines:  
 Each Homework will have its own page on the right of this wiki. 
 You need to put your homework links there. 
