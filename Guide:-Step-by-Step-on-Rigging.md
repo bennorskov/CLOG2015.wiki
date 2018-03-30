@@ -13,7 +13,7 @@ Here is a basic step-by-step guide from Jessie Contour about how to setup a rig 
 * Paint skin weights
 * Animate amazing things
 
-###A useful master-rigging trick to orient controls to the joints properly:
+### A useful master-rigging trick to orient controls to the joints properly:
 1. Create nurbs circle, name it x_control, leave it at position (0,0,0) rotation (0,0,0)
 2. Hit cmd+g to put in group, rename group x_offset
 3. Snap x_offset to joint (with x_control inside of it) - now the group has position values but the control is still at (0,0,0).
